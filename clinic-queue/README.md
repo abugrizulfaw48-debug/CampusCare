@@ -3,6 +3,7 @@
 Students book a slot, follow a live queue position and get SMS updates. Clinic staff check patients in, call the next one, and handle walk-ins and emergencies.
 
 ## Set up on XAMPP
+## MY DOCUMENTATION
 
 1. Copy the `clinic-queue` folder into `C:\xampp\htdocs\`.
 2. Open the XAMPP Control Panel and **Start** Apache and MySQL.
